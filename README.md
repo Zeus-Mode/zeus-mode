@@ -38,7 +38,7 @@ Then follow [Getting started](https://zeusmode.ai/docs/getting-started/).
 |---|---|
 | Coding tools | Claude Code and Codex. You need one of them, or both, on the same Mac. |
 | Computer | A Mac with macOS 14 Sonoma or newer. Apple silicon and Intel: one download for both. |
-| Also needed | GitHub's command-line tool, `gh`. Zeus Mode signs it in for you. |
+| Also needed | GitHub's command-line tool, `gh`, signed in. Setup does not sign it in: run `gh auth login` before setup. Signing in to a team also signs `gh` in. |
 | Other systems | Only for macOS. There is no Windows or Linux version. |
 
 More: [What does Zeus Mode work with?](https://zeusmode.ai/docs/what-is-supported/)
